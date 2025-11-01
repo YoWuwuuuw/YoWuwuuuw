@@ -19,7 +19,7 @@ Hi, I'm **YoWuwuuuw**, a junior majoring in Software Engineering, **Seata Commit
   
 ## 🛠️ Tech Stack & Focus Areas
 
-**Backend Development:** `Java`, `Go`, `Python`, `Lua`, `Spring`, `Spring Boot`, `MyBatis`  
+**Backend Development:** `Java`, `C++`, `Go`, `Python`, `Lua`, `Spring Boot`, `MyBatis`  
 
 **Database & Storage:** `SQL`, `MySQL`, `Redis`, `PostgreSQL`, `Etcd`
 
@@ -39,9 +39,7 @@ Hi, I'm **YoWuwuuuw**, a junior majoring in Software Engineering, **Seata Commit
 ## 📃 Contributions & Working on
 ### GSoC2025
 - Metadata support for service registry and loadbalance [#7533](https://github.com/apache/incubator-seata/pull/7533)
-  - Meta-support for nacos [branch](https://github.com/YoWuwuuuw/incubator-seata/tree/gsoc-metadata-support-nacos)
-  - Meta-support for consul [branch](https://github.com/YoWuwuuuw/incubator-seata/tree/gsoc-metadata-support-consul)
-  - Meta-support for eureka [branch](https://github.com/YoWuwuuuw/incubator-seata/tree/gsoc-metadata-support-eureka)
+  - Meta-support for each registry center [#7756](https://github.com/apache/incubator-seata/pull/7756) [#7753](https://github.com/apache/incubator-seata/pull/7753) [#7748](https://github.com/apache/incubator-seata/pull/7748) [#7746](https://github.com/apache/incubator-seata/pull/7746) [#7745](https://github.com/apache/incubator-seata/pull/7745)
 - Configurable and Extensible Routing Filter Chain [#7550](https://github.com/apache/incubator-seata/pull/7550)
 - Enhance close() logic [#7375](https://github.com/apache/incubator-seata/pull/7375), Add checks to RegistryFactory [#7345](https://github.com/apache/incubator-seata/pull/7345)
 
